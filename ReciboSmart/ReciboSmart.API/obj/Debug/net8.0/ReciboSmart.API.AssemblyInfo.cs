@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ReciboSmart.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9d0ca91f9168a722628dfeadbbf4792b2c8da21c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c38fb75898ce1bba8a088ce34b709c7ee683be86")]
 [assembly: System.Reflection.AssemblyProductAttribute("ReciboSmart.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ReciboSmart.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

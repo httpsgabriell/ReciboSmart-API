@@ -132,3 +132,4 @@ C:\Users\gabej\RiderProjects\tA_API\ReciboSmart\ReciboSmart.API\obj\Debug\net8.0
 C:\Users\gabej\RiderProjects\tA_API\ReciboSmart\ReciboSmart.API\obj\Debug\net8.0\ReciboSmart.API.pdb
 C:\Users\gabej\RiderProjects\tA_API\ReciboSmart\ReciboSmart.API\obj\Debug\net8.0\ReciboSmart.API.genruntimeconfig.cache
 C:\Users\gabej\RiderProjects\tA_API\ReciboSmart\ReciboSmart.API\obj\Debug\net8.0\ref\ReciboSmart.API.dll
+C:\Users\gabej\RiderProjects\tA_API\ReciboSmart\ReciboSmart.API\obj\Debug\net8.0\ReciboSmart.API.sourcelink.json
